@@ -1,0 +1,119 @@
+
+.mainColor
+{
+   color: #213547;
+}
+.bgColor
+{
+    background-color: #1abc9c
+}
+.footer {
+  background-color: #213547;
+  color: white;
+}
+body
+{
+  padding: 85px 0px;
+}
+.copyRighy {
+  background-color: #1A252F;
+}
+
+.star {
+  position: relative;
+}
+
+.star::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background-color:  #213547;
+  position: absolute;
+  top: 50%;
+  left:53%;
+  transform: translateY(-50%);
+}
+.star::before{
+  content: "";
+  width: 80px;
+  height: 4px;
+  background-color: #213547;
+  position: absolute;
+  top: 50%;
+  right:53%;
+  transform: translateY(-50%);
+}
+.starWhite{
+  position: relative;
+}
+
+.starWhite::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background-color:  white;
+  position: absolute;
+  top: 50%;
+  left:53%;
+  transform: translateY(-50%);
+}
+.starWhite::before{
+  content: "";
+  width: 80px;
+  height: 4px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  right:53%;
+  transform: translateY(-50%);
+}
+
+.btn
+{
+  background-color: #1abc9c !important;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0 transparent!important;
+}
+label
+{
+  color: #1abc9c;
+}
+.layer
+{
+  background-color: #1abc9c;
+  opacity: 0;
+  transition: all .8s;
+  cursor: pointer ;
+}
+.inner:hover .layer
+{
+opacity: .9;
+}
+
+.nav-item .active
+{
+
+  background-color: #1abc9c;
+  border-radius: 10px;
+
+}
+
+.icon
+{
+  border: 1px solid white;
+  padding: 8px;
+  border-radius: 50%;
+
+  /* text-align: center; */
+}
+
+
+@media screen and (min-width:600px) {
+ .collapse
+{
+  display: flex;
+  justify-content: flex-end;
+} 
+}

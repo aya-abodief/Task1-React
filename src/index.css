@@ -13,7 +13,9 @@
 }
 body
 {
-  padding: 85px 0px;
+  padding-top: 85px;
+ 
+ 
 }
 .copyRighy {
   background-color: #1A252F;
@@ -117,3 +119,8 @@ opacity: .9;
   justify-content: flex-end;
 } 
 }
+/* 
+.bg-success
+{
+  height: 200vh;
+} */

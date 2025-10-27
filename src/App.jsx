@@ -45,7 +45,10 @@ function App() {
       {/* <Navbar/> */}
       {/* <Home/> */}
 
-      <RouterProvider router={router} />
+  <RouterProvider router={router} />
+
+
+    
       {/* <Footer /> */}
     </>
   )
